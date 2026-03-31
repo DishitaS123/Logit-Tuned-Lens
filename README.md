@@ -387,20 +387,3 @@ python examples.py
 }
 ```
 
-## Contributing
-
-Contributions welcome! Areas for improvement:
-- Support for more model architectures
-- Additional analysis metrics
-- Performance optimizations
-- Extended documentation
-
-## License
-
-MIT License - See LICENSE file for details
-
----
-
-**Questions?** Open an issue or contact the author.
-
-**Want to extend this?** Pull requests are welcome!
